@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexusRec AI - Intelligent Product Recommendation Agent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header Navbar -->
+    <header class="navbar">
+      <div class="brand">
+        <div class="logo-icon">🤖</div>
+        <div class="brand-text">
+          <span class="brand-title">NexusRec <span class="badge-ai">AI AGENT</span></span>
+          <span class="brand-sub">Cognitive E-Commerce Recommender</span>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <button id="btn-cold-start-wizard" class="btn btn-secondary">
+          <span class="icon">✨</span> Cold-Start Wizard
+        </button>
+        <button id="btn-view-catalogue" class="btn btn-outline">
+          <span class="icon">📦</span> Product Catalogue (25)
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <!-- Persona Switcher Bar -->
+      <section class="persona-section">
+        <div class="section-header">
+          <h2>Select Benchmark Persona</h2>
+          <p class="section-subtitle">Click a profile below to evaluate AI recommendations across diverse user scenarios</p>
+        </div>
+        <div id="persona-grid" class="persona-grid">
+          <!-- Dynamically populated persona cards -->
+        </div>
+      </section>
+
+      <!-- Active User Profile Banner -->
+      <section id="user-banner" class="user-banner glass-card">
+        <div class="banner-content">
+          <div class="user-header">
+            <div class="user-avatar" id="banner-avatar">👤</div>
+            <div class="user-info">
+              <div class="user-name-row">
+                <h3 id="banner-name">Loading Persona...</h3>
+                <span id="banner-cold-tag" class="tag tag-cold">COLD START</span>
+              </div>
+              <p id="banner-desc">Loading persona details...</p>
+            </div>
+          </div>
+
+          <div class="user-constraints-grid">
+            <div class="constraint-pill">
+              <span class="pill-label">Stated Request</span>
+              <span class="pill-value" id="banner-query">"..."</span>
+            </div>
+            <div class="constraint-pill">
+              <span class="pill-label">Max Budget</span>
+              <span class="pill-value highlight-green" id="banner-budget">$0</span>
+            </div>
+            <div class="constraint-pill">
+              <span class="pill-label">Implicit History</span>
+              <div class="history-chips" id="banner-history">
+                <span class="chip">None</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Custom Query Bar -->
+      <section class="custom-query-section glass-card">
+        <h3>🔍 Try Custom Prompt Search</h3>
+        <form id="search-form" class="search-form">
+          <input type="text" id="query-input" class="input-query" placeholder="e.g. 'Lightweight laptop for programming under $1200 with 16GB RAM'..." required />
+          <input type="number" id="budget-input" class="input-budget" placeholder="Max $ (Optional)" />
+          <button type="submit" class="btn btn-primary" id="btn-search">
+            <span>Ask NexusRec Agent</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Recommendations Container -->
+      <section class="recommendations-section">
+        <div class="results-header">
+          <div>
+            <h2 id="results-title">Ranked AI Recommendations</h2>
+            <p class="section-subtitle" id="results-subtitle">Generated using Hybrid Candidate Filtering + LLM Cognitive Re-Ranking</p>
+          </div>
+          <div class="filter-badge" id="results-count-badge">Top 4 Matches</div>
+        </div>
+
+        <div id="loading-spinner" class="loading-spinner hidden">
+          <div class="spinner"></div>
+          <p>NexusRec AI is analyzing candidates and building rationales...</p>
+        </div>
+
+        <div id="recommendations-grid" class="recommendations-grid">
+          <!-- Dynamically inserted recommendation cards -->
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>NexusRec AI Agent — Built for 24-Hour AI Agent Challenge • Python 3.11 + FastAPI + Hybrid Cognitive Reasoning</p>
+    </footer>
+  </div>
+
+  <!-- Cold Start Wizard Modal -->
+  <div id="modal-cold-start" class="modal-overlay hidden">
+    <div class="modal-card glass-card">
+      <div class="modal-header">
+        <h3>✨ Cold-Start Dynamic Onboarding Wizard</h3>
+        <button class="modal-close" id="close-cold-modal">&times;</button>
+      </div>
+      <div class="modal-body" id="wizard-body">
+        <!-- Wizard step form populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Catalogue Browser Modal -->
+  <div id="modal-catalogue" class="modal-overlay hidden">
+    <div class="modal-card modal-large glass-card">
+      <div class="modal-header">
+        <h3>📦 Product Catalogue (25 Items)</h3>
+        <button class="modal-close" id="close-cat-modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="cat-filter-bar">
+          <input type="text" id="cat-search" placeholder="Search by name, tag, specs..." />
+          <select id="cat-category-select">
+            <option value="">All Categories</option>
+            <option value="Laptops">Laptops</option>
+            <option value="Audio">Audio</option>
+            <option value="Wearables">Wearables</option>
+            <option value="Smart Home">Smart Home</option>
+            <option value="Gaming & Accessories">Gaming & Accessories</option>
+          </select>
+        </div>
+        <div id="catalogue-grid" class="catalogue-grid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

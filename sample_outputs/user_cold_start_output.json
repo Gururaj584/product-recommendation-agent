@@ -1,0 +1,142 @@
+{
+  "status": "success",
+  "user_id": "user_cold_start",
+  "user_name": "Alex Chen (Cold Start)",
+  "user_description": "First-time visitor with no recorded browsing or purchase history. Looking for a portable, battery-efficient laptop for computer science studies.",
+  "is_cold_start": true,
+  "explicit_constraints": {
+    "category": "Laptops",
+    "max_budget": 1000.0,
+    "desired_tags": [
+      "lightweight",
+      "long battery",
+      "student"
+    ],
+    "query": "I need a dependable laptop for college computer science. It must have at least 16GB RAM, long battery life for all-day lectures, be lightweight, and cost under $1000."
+  },
+  "implicit_history_summary": {
+    "implicit_brands": [],
+    "implicit_categories": [],
+    "historical_avg_price": 0,
+    "frequent_tags": [],
+    "has_history": false
+  },
+  "recommendations": [
+    {
+      "rank": 1,
+      "id": "laptop_lenovo_ideapad_slim5",
+      "name": "Lenovo IdeaPad Slim 5 16\"",
+      "brand": "Lenovo",
+      "category": "Laptops",
+      "price": 649.0,
+      "rating": 4.5,
+      "review_count": 1150,
+      "in_stock": true,
+      "tags": [
+        "budget",
+        "student",
+        "long battery",
+        "windows",
+        "ryzen",
+        "value",
+        "lightweight"
+      ],
+      "specs": {
+        "processor": "AMD Ryzen 7 7730U",
+        "ram": "16GB DDR4",
+        "storage": "512GB SSD",
+        "battery_life": "12 hours",
+        "weight_lbs": 4.1,
+        "display": "16-inch FHD+ IPS"
+      },
+      "compatibility": [
+        "Windows 11"
+      ],
+      "description": "An unbeatable budget laptop for students and professionals. Offers snappy 8-core Ryzen performance, crisp 16:10 display, and all-day battery endurance.",
+      "match_score": 61.1,
+      "rationale": "At $649.00, it fits comfortably within your $1,000.00 budget saving you $351.00. Features key requested attributes: lightweight, long battery, student. Highly rated (4.5/5.0 stars with 1150 reviews), making it a reliable pick for new users. Offers outstanding 12 hours endurance.",
+      "key_highlights": [
+        "budget",
+        "student",
+        "long battery",
+        "windows"
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "laptop_acer_aspire_5",
+      "name": "Acer Aspire 5 Slim",
+      "brand": "Acer",
+      "category": "Laptops",
+      "price": 449.0,
+      "rating": 4.3,
+      "review_count": 2300,
+      "in_stock": true,
+      "tags": [
+        "budget",
+        "student",
+        "entry level",
+        "windows",
+        "everyday"
+      ],
+      "specs": {
+        "processor": "Intel Core i5-1335U",
+        "ram": "8GB DDR4",
+        "storage": "512GB SSD",
+        "battery_life": "9.5 hours",
+        "weight_lbs": 3.8,
+        "display": "15.6-inch FHD IPS"
+      },
+      "compatibility": [
+        "Windows 11"
+      ],
+      "description": "Dependable, wallet-friendly everyday laptop for browsing, typing essays, and streaming HD content without breaking the bank.",
+      "match_score": 32.5,
+      "rationale": "At $449.00, it fits comfortably within your $1,000.00 budget saving you $551.00. Features key requested attributes: student. Highly rated (4.3/5.0 stars with 2300 reviews), making it a reliable pick for new users. Offers outstanding 9.5 hours endurance.",
+      "key_highlights": [
+        "budget",
+        "student",
+        "entry level",
+        "windows"
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "laptop_hp_envy_x360_15",
+      "name": "HP Envy x360 2-in-1 15.6\"",
+      "brand": "HP",
+      "category": "Laptops",
+      "price": 829.99,
+      "rating": 4.5,
+      "review_count": 940,
+      "in_stock": true,
+      "tags": [
+        "2-in-1",
+        "touchscreen",
+        "ryzen",
+        "windows",
+        "student",
+        "value"
+      ],
+      "specs": {
+        "processor": "AMD Ryzen 5 7530U",
+        "ram": "16GB DDR4",
+        "storage": "512GB NVMe SSD",
+        "battery_life": "11.5 hours",
+        "weight_lbs": 4.1
+      },
+      "compatibility": [
+        "Windows 11"
+      ],
+      "description": "Flexible 360-degree hinge converts this sleek aluminum laptop into a drawing tablet or presentation screen for versatile work.",
+      "match_score": 32.4,
+      "rationale": "At $829.99, it fits comfortably within your $1,000.00 budget saving you $170.01. Features key requested attributes: student. Highly rated (4.5/5.0 stars with 940 reviews), making it a reliable pick for new users. Offers outstanding 11.5 hours endurance.",
+      "key_highlights": [
+        "2-in-1",
+        "touchscreen",
+        "ryzen",
+        "windows"
+      ]
+    }
+  ]
+}

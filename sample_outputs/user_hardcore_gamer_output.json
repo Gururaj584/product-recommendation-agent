@@ -1,0 +1,166 @@
+{
+  "status": "success",
+  "user_id": "user_hardcore_gamer",
+  "user_name": "Marcus Vance (Gamer & Power User)",
+  "user_description": "Esports gamer and software developer building a dual-monitor workstation rig.",
+  "is_cold_start": false,
+  "explicit_constraints": {
+    "category": "Laptops",
+    "max_budget": 1850.0,
+    "desired_tags": [
+      "gaming",
+      "oled",
+      "240hz",
+      "dual monitor support",
+      "performance"
+    ],
+    "query": "I want a high-performance laptop or display setup for competitive gaming (240Hz/OLED) that can easily drive my dual-monitor desktop setup via Thunderbolt."
+  },
+  "implicit_history_summary": {
+    "implicit_brands": [
+      "LG",
+      "Keychron",
+      "CalDigit",
+      "Logitech",
+      "ASUS"
+    ],
+    "implicit_categories": [
+      "Gaming & Accessories",
+      "Laptops"
+    ],
+    "historical_avg_price": 693.4,
+    "frequent_tags": [
+      "gaming",
+      "dual monitor support",
+      "macOS",
+      "windows",
+      "oled"
+    ],
+    "has_history": true
+  },
+  "recommendations": [
+    {
+      "rank": 1,
+      "id": "laptop_asus_rog_zephyrus_g16",
+      "name": "ASUS ROG Zephyrus G16 Gaming Laptop",
+      "brand": "ASUS",
+      "category": "Laptops",
+      "price": 1799.0,
+      "rating": 4.7,
+      "review_count": 640,
+      "in_stock": true,
+      "tags": [
+        "gaming",
+        "rtx 4070",
+        "oled",
+        "240hz",
+        "dual monitor support",
+        "performance",
+        "rgb"
+      ],
+      "specs": {
+        "processor": "Intel Core Ultra 9 185H",
+        "gpu": "NVIDIA GeForce RTX 4070 8GB",
+        "ram": "32GB LPDDR5X",
+        "storage": "1TB PCIe 4.0 SSD",
+        "battery_life": "8 hours",
+        "weight_lbs": 4.1,
+        "display": "16-inch ROG Nebula OLED 240Hz"
+      },
+      "compatibility": [
+        "Windows 11",
+        "Multi-Monitor Support"
+      ],
+      "description": "Ultra-thin gaming power meet sleek aesthetics. Packed with RTX 4070, lightning-fast 240Hz OLED display, and comprehensive I/O for dual-monitor gaming rigs.",
+      "match_score": 91.0,
+      "rationale": "Priced at $1,799.00, it aligns precisely with your target budget limit. Features key requested attributes: gaming, oled, 240hz, dual monitor support, performance. Matches your past brand preference for ASUS. Offers outstanding 8 hours endurance.",
+      "key_highlights": [
+        "gaming",
+        "rtx 4070",
+        "oled",
+        "240hz"
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "laptop_dell_xps_14",
+      "name": "Dell XPS 14 OLED",
+      "brand": "Dell",
+      "category": "Laptops",
+      "price": 1499.0,
+      "rating": 4.6,
+      "review_count": 890,
+      "in_stock": true,
+      "tags": [
+        "oled",
+        "windows",
+        "intel ultra",
+        "lightweight",
+        "premium",
+        "creator",
+        "touchscreen"
+      ],
+      "specs": {
+        "processor": "Intel Core Ultra 7 155H",
+        "ram": "16GB LPDDR5X",
+        "storage": "1TB NVMe SSD",
+        "battery_life": "13 hours",
+        "weight_lbs": 3.7,
+        "display": "14.5-inch 3.2K OLED Touch"
+      },
+      "compatibility": [
+        "Windows 11",
+        "Android"
+      ],
+      "description": "Crafted with machined aluminum and Gorilla Glass 3, the Dell XPS 14 delivers striking OLED visuals and AI-accelerated Intel Core Ultra performance.",
+      "match_score": 37.5,
+      "rationale": "At $1,499.00, it fits comfortably within your $1,850.00 budget saving you $351.00. Features key requested attributes: oled. Offers outstanding 13 hours endurance.",
+      "key_highlights": [
+        "oled",
+        "windows",
+        "intel ultra",
+        "lightweight"
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "laptop_lenovo_ideapad_slim5",
+      "name": "Lenovo IdeaPad Slim 5 16\"",
+      "brand": "Lenovo",
+      "category": "Laptops",
+      "price": 649.0,
+      "rating": 4.5,
+      "review_count": 1150,
+      "in_stock": true,
+      "tags": [
+        "budget",
+        "student",
+        "long battery",
+        "windows",
+        "ryzen",
+        "value",
+        "lightweight"
+      ],
+      "specs": {
+        "processor": "AMD Ryzen 7 7730U",
+        "ram": "16GB DDR4",
+        "storage": "512GB SSD",
+        "battery_life": "12 hours",
+        "weight_lbs": 4.1,
+        "display": "16-inch FHD+ IPS"
+      },
+      "compatibility": [
+        "Windows 11"
+      ],
+      "description": "An unbeatable budget laptop for students and professionals. Offers snappy 8-core Ryzen performance, crisp 16:10 display, and all-day battery endurance.",
+      "match_score": 32.5,
+      "rationale": "At $649.00, it fits comfortably within your $1,850.00 budget saving you $1,201.00. Offers outstanding 12 hours endurance.",
+      "key_highlights": [
+        "budget",
+        "student",
+        "long battery",
+        "windows"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "user_id": "user_cold_start",
+    "name": "Alex Chen (Cold Start)",
+    "description": "First-time visitor with no recorded browsing or purchase history. Looking for a portable, battery-efficient laptop for computer science studies.",
+    "is_cold_start": true,
+    "past_purchases": [],
+    "browsing_history": [],
+    "explicit_preferences": {
+      "category": "Laptops",
+      "max_budget": 1000.00,
+      "desired_tags": ["lightweight", "long battery", "student"],
+      "must_have_specs": {
+        "ram": "16GB",
+        "battery_life": "10+ hours"
+      },
+      "query_prompt": "I need a dependable laptop for college computer science. It must have at least 16GB RAM, long battery life for all-day lectures, be lightweight, and cost under $1000."
+    }
+  },
+  {
+    "user_id": "user_apple_ecosystem",
+    "name": "Sarah Jenkins (Apple Ecosystem & Premium Listener)",
+    "description": "Active customer deeply invested in the Apple ecosystem. Frequently travels for work and demands elite Active Noise Cancellation.",
+    "is_cold_start": false,
+    "past_purchases": [
+      {
+        "id": "laptop_macbook_air_m3",
+        "date": "2024-02-15",
+        "category": "Laptops",
+        "brand": "Apple"
+      },
+      {
+        "id": "wearable_apple_watch_ultra_2",
+        "date": "2023-11-20",
+        "category": "Wearables",
+        "brand": "Apple"
+      }
+    ],
+    "browsing_history": [
+      "audio_apple_airpods_max",
+      "audio_sony_wh1000xm5",
+      "audio_bose_quietcomfort_ultra",
+      "audio_apple_airpods_pro_2"
+    ],
+    "explicit_preferences": {
+      "category": "Audio",
+      "max_budget": 600.00,
+      "desired_tags": ["anc", "wireless", "spatial audio", "apple ecosystem"],
+      "preferred_brands": ["Apple", "Sony", "Bose"],
+      "query_prompt": "Looking for top-tier wireless headphones or earbuds with unmatched noise cancellation for frequent flights and seamless integration with my MacBook and iPhone."
+    }
+  },
+  {
+    "user_id": "user_hardcore_gamer",
+    "name": "Marcus Vance (Gamer & Power User)",
+    "description": "Esports gamer and software developer building a dual-monitor workstation rig.",
+    "is_cold_start": false,
+    "past_purchases": [
+      {
+        "id": "gaming_logitech_g_pro_x_superlight_2",
+        "date": "2024-01-10",
+        "category": "Gaming & Accessories",
+        "brand": "Logitech"
+      },
+      {
+        "id": "gaming_keychron_q1_max",
+        "date": "2024-03-05",
+        "category": "Gaming & Accessories",
+        "brand": "Keychron"
+      }
+    ],
+    "browsing_history": [
+      "laptop_asus_rog_zephyrus_g16",
+      "gaming_lg_ultragear_27",
+      "accessory_caldigit_ts4_dock"
+    ],
+    "explicit_preferences": {
+      "category": "Laptops",
+      "max_budget": 1850.00,
+      "desired_tags": ["gaming", "oled", "240hz", "dual monitor support", "performance"],
+      "must_have_specs": {
+        "gpu": "RTX 4070"
+      },
+      "query_prompt": "I want a high-performance laptop or display setup for competitive gaming (240Hz/OLED) that can easily drive my dual-monitor desktop setup via Thunderbolt."
+    }
+  },
+  {
+    "user_id": "user_value_audiophile",
+    "name": "David Kim (Value Hunter & Audiophile)",
+    "description": "Smart shopper looking for high-fidelity sound or ANC without paying brand premium markup.",
+    "is_cold_start": false,
+    "past_purchases": [
+      {
+        "id": "accessory_anker_737_powerbank",
+        "date": "2023-09-14",
+        "category": "Gaming & Accessories",
+        "brand": "Anker"
+      }
+    ],
+    "browsing_history": [
+      "audio_anker_soundcore_q45",
+      "audio_sennheiser_hd560s",
+      "laptop_lenovo_ideapad_slim5"
+    ],
+    "explicit_preferences": {
+      "category": "Audio",
+      "max_budget": 160.00,
+      "desired_tags": ["budget", "value", "audiophile", "anc", "long battery"],
+      "query_prompt": "I want great sounding headphones under $150. Either incredible neutral audiophile sound for home listening or long battery ANC for daily commutes."
+    }
+  }
+]

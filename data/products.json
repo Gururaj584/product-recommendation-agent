@@ -1,0 +1,485 @@
+[
+  {
+    "id": "laptop_macbook_air_m3",
+    "name": "Apple MacBook Air 15-inch (M3)",
+    "category": "Laptops",
+    "brand": "Apple",
+    "price": 1299.00,
+    "rating": 4.8,
+    "review_count": 1420,
+    "in_stock": true,
+    "tags": ["lightweight", "long battery", "macOS", "m3", "silent", "portable", "student", "creator"],
+    "specs": {
+      "processor": "Apple M3 8-core CPU",
+      "ram": "16GB Unified Memory",
+      "storage": "512GB SSD",
+      "battery_life": "18 hours",
+      "weight_lbs": 3.3,
+      "display": "15.3-inch Liquid Retina"
+    },
+    "compatibility": ["macOS", "iOS", "Apple Ecosystem"],
+    "description": "Supercharged by the M3 chip, the 15-inch MacBook Air combines stunning performance and up to 18 hours of battery life into an ultra-portable aluminum enclosure."
+  },
+  {
+    "id": "laptop_dell_xps_14",
+    "name": "Dell XPS 14 OLED",
+    "category": "Laptops",
+    "brand": "Dell",
+    "price": 1499.00,
+    "rating": 4.6,
+    "review_count": 890,
+    "in_stock": true,
+    "tags": ["oled", "windows", "intel ultra", "lightweight", "premium", "creator", "touchscreen"],
+    "specs": {
+      "processor": "Intel Core Ultra 7 155H",
+      "ram": "16GB LPDDR5X",
+      "storage": "1TB NVMe SSD",
+      "battery_life": "13 hours",
+      "weight_lbs": 3.7,
+      "display": "14.5-inch 3.2K OLED Touch"
+    },
+    "compatibility": ["Windows 11", "Android"],
+    "description": "Crafted with machined aluminum and Gorilla Glass 3, the Dell XPS 14 delivers striking OLED visuals and AI-accelerated Intel Core Ultra performance."
+  },
+  {
+    "id": "laptop_lenovo_ideapad_slim5",
+    "name": "Lenovo IdeaPad Slim 5 16\"",
+    "category": "Laptops",
+    "brand": "Lenovo",
+    "price": 649.00,
+    "rating": 4.5,
+    "review_count": 1150,
+    "in_stock": true,
+    "tags": ["budget", "student", "long battery", "windows", "ryzen", "value", "lightweight"],
+    "specs": {
+      "processor": "AMD Ryzen 7 7730U",
+      "ram": "16GB DDR4",
+      "storage": "512GB SSD",
+      "battery_life": "12 hours",
+      "weight_lbs": 4.1,
+      "display": "16-inch FHD+ IPS"
+    },
+    "compatibility": ["Windows 11"],
+    "description": "An unbeatable budget laptop for students and professionals. Offers snappy 8-core Ryzen performance, crisp 16:10 display, and all-day battery endurance."
+  },
+  {
+    "id": "laptop_asus_rog_zephyrus_g16",
+    "name": "ASUS ROG Zephyrus G16 Gaming Laptop",
+    "category": "Laptops",
+    "brand": "ASUS",
+    "price": 1799.00,
+    "rating": 4.7,
+    "review_count": 640,
+    "in_stock": true,
+    "tags": ["gaming", "rtx 4070", "oled", "240hz", "dual monitor support", "performance", "rgb"],
+    "specs": {
+      "processor": "Intel Core Ultra 9 185H",
+      "gpu": "NVIDIA GeForce RTX 4070 8GB",
+      "ram": "32GB LPDDR5X",
+      "storage": "1TB PCIe 4.0 SSD",
+      "battery_life": "8 hours",
+      "weight_lbs": 4.1,
+      "display": "16-inch ROG Nebula OLED 240Hz"
+    },
+    "compatibility": ["Windows 11", "Multi-Monitor Support"],
+    "description": "Ultra-thin gaming power meet sleek aesthetics. Packed with RTX 4070, lightning-fast 240Hz OLED display, and comprehensive I/O for dual-monitor gaming rigs."
+  },
+  {
+    "id": "laptop_acer_aspire_5",
+    "name": "Acer Aspire 5 Slim",
+    "category": "Laptops",
+    "brand": "Acer",
+    "price": 449.00,
+    "rating": 4.3,
+    "review_count": 2300,
+    "in_stock": true,
+    "tags": ["budget", "student", "entry level", "windows", "everyday"],
+    "specs": {
+      "processor": "Intel Core i5-1335U",
+      "ram": "8GB DDR4",
+      "storage": "512GB SSD",
+      "battery_life": "9.5 hours",
+      "weight_lbs": 3.8,
+      "display": "15.6-inch FHD IPS"
+    },
+    "compatibility": ["Windows 11"],
+    "description": "Dependable, wallet-friendly everyday laptop for browsing, typing essays, and streaming HD content without breaking the bank."
+  },
+  {
+    "id": "audio_apple_airpods_max",
+    "name": "Apple AirPods Max",
+    "category": "Audio",
+    "brand": "Apple",
+    "price": 549.00,
+    "rating": 4.7,
+    "review_count": 3100,
+    "in_stock": true,
+    "tags": ["anc", "wireless", "spatial audio", "premium", "apple ecosystem", "over-ear"],
+    "specs": {
+      "noise_cancellation": "Active Noise Cancellation + Transparency",
+      "battery_life": "20 hours",
+      "connectivity": "Bluetooth 5.0 / Apple H1 Chip",
+      "weight_grams": 384.8
+    },
+    "compatibility": ["macOS", "iOS", "Apple Watch", "Apple TV"],
+    "description": "The ultimate personal listening experience. Apple-designed dynamic driver delivers high-fidelity audio, computational audio, and industry-leading ANC."
+  },
+  {
+    "id": "audio_sony_wh1000xm5",
+    "name": "Sony WH-1000XM5 Wireless Headphones",
+    "category": "Audio",
+    "brand": "Sony",
+    "price": 398.00,
+    "rating": 4.8,
+    "review_count": 4800,
+    "in_stock": true,
+    "tags": ["anc", "wireless", "audiophile", "long battery", "multipoint", "over-ear"],
+    "specs": {
+      "noise_cancellation": "Industry Leading Dual Processor ANC",
+      "battery_life": "30 hours",
+      "connectivity": "Bluetooth 5.2 / LDAC / 3.5mm",
+      "weight_grams": 250
+    },
+    "compatibility": ["Windows", "macOS", "iOS", "Android"],
+    "description": "Magnificent sound quality with two processors and eight microphones for incredible noise cancellation and ultra-clear hands-free calling."
+  },
+  {
+    "id": "audio_bose_quietcomfort_ultra",
+    "name": "Bose QuietComfort Ultra Headphones",
+    "category": "Audio",
+    "brand": "Bose",
+    "price": 429.00,
+    "rating": 4.6,
+    "review_count": 1950,
+    "in_stock": true,
+    "tags": ["anc", "comfort", "immersive audio", "wireless", "travel", "over-ear"],
+    "specs": {
+      "noise_cancellation": "CustomTune World-Class ANC",
+      "battery_life": "24 hours",
+      "connectivity": "Bluetooth 5.3 / Snapdragon Sound",
+      "weight_grams": 254
+    },
+    "compatibility": ["Windows", "macOS", "iOS", "Android"],
+    "description": "World-class noise cancellation, quieter than ever before. Breakthrough spatial audio makes your music feel real and immersive."
+  },
+  {
+    "id": "audio_anker_soundcore_q45",
+    "name": "Anker Soundcore Space Q45",
+    "category": "Audio",
+    "brand": "Anker",
+    "price": 129.99,
+    "rating": 4.5,
+    "review_count": 2750,
+    "in_stock": true,
+    "tags": ["budget", "anc", "value", "long battery", "wireless", "over-ear"],
+    "specs": {
+      "noise_cancellation": "Adaptive Active Noise Cancellation",
+      "battery_life": "50 hours",
+      "connectivity": "Bluetooth 5.3 / LDAC",
+      "weight_grams": 292
+    },
+    "compatibility": ["Windows", "macOS", "iOS", "Android"],
+    "description": "Exceptional active noise cancellation and up to 50 hours of playback at a fraction of premium headphone prices. Outstanding value for money."
+  },
+  {
+    "id": "audio_sennheiser_hd560s",
+    "name": "Sennheiser HD 560S Reference Headphones",
+    "category": "Audio",
+    "brand": "Sennheiser",
+    "price": 149.95,
+    "rating": 4.7,
+    "review_count": 1620,
+    "in_stock": true,
+    "tags": ["wired", "audiophile", "open-back", "neutral sound", "value", "gaming"],
+    "specs": {
+      "noise_cancellation": "None (Open-Back Design)",
+      "battery_life": "N/A (Wired)",
+      "connectivity": "6.35mm / 3.5mm jack",
+      "weight_grams": 240
+    },
+    "compatibility": ["PC", "Mac", "Audio Interface", "Amplifier"],
+    "description": "Linear acoustic tuning for analytical listening sessions. Accurate bass response, ultra-comfortable plush ear cushions, and natural soundstage."
+  },
+  {
+    "id": "audio_apple_airpods_pro_2",
+    "name": "Apple AirPods Pro (2nd Gen, USB-C)",
+    "category": "Audio",
+    "brand": "Apple",
+    "price": 249.00,
+    "rating": 4.8,
+    "review_count": 8900,
+    "in_stock": true,
+    "tags": ["in-ear", "anc", "wireless", "apple ecosystem", "h2 chip", "portable"],
+    "specs": {
+      "noise_cancellation": "2x Active Noise Cancellation + Adaptive Audio",
+      "battery_life": "6 hours (30 hours with case)",
+      "connectivity": "Bluetooth 5.3 / Apple H2 Chip",
+      "weight_grams": 5.3
+    },
+    "compatibility": ["iOS", "macOS", "Apple Watch"],
+    "description": "Pro-level Active Noise Cancellation, Adaptive Audio, and Personalized Spatial Audio with dynamic head tracking. Seamless switching across Apple devices."
+  },
+  {
+    "id": "wearable_apple_watch_ultra_2",
+    "name": "Apple Watch Ultra 2",
+    "category": "Wearables",
+    "brand": "Apple",
+    "price": 799.00,
+    "rating": 4.9,
+    "review_count": 1250,
+    "in_stock": true,
+    "tags": ["smartwatch", "fitness", "titanium", "gps", "outdoor", "apple ecosystem"],
+    "specs": {
+      "display": "3000 nits Always-On Retina",
+      "battery_life": "36 hours normal (72 hours low power)",
+      "water_resistance": "100m / EN13319 Dive Certified",
+      "case": "49mm Titanium"
+    },
+    "compatibility": ["iOS"],
+    "description": "The ultimate sports and adventure watch. Rugged titanium case, precision dual-frequency GPS, and the brightest Apple display ever."
+  },
+  {
+    "id": "wearable_garmin_epix_pro",
+    "name": "Garmin Epix Pro (Gen 2) Sapphire",
+    "category": "Wearables",
+    "brand": "Garmin",
+    "price": 899.99,
+    "rating": 4.8,
+    "review_count": 530,
+    "in_stock": true,
+    "tags": ["smartwatch", "fitness", "amoled", "long battery", "gps", "triathlon"],
+    "specs": {
+      "display": "1.3-inch AMOLED",
+      "battery_life": "16 days in smartwatch mode",
+      "water_resistance": "10 ATM",
+      "sensors": "Elevate Gen 5 Optical Heart Rate, Multi-Band GPS"
+    },
+    "compatibility": ["iOS", "Android"],
+    "description": "High-performance smartwatch featuring a brilliant AMOLED display, built-in LED flashlight, and advanced training metrics for elite athletes."
+  },
+  {
+    "id": "wearable_galaxy_watch_6",
+    "name": "Samsung Galaxy Watch 6 Classic",
+    "category": "Wearables",
+    "brand": "Samsung",
+    "price": 349.99,
+    "rating": 4.5,
+    "review_count": 1400,
+    "in_stock": true,
+    "tags": ["smartwatch", "android", "health", "rotating bezel", "value"],
+    "specs": {
+      "display": "1.5-inch Super AMOLED",
+      "battery_life": "40 hours",
+      "operating_system": "Wear OS Powered by Samsung",
+      "sensors": "BioActive Sensor (ECG, BIA, HR)"
+    },
+    "compatibility": ["Android", "Samsung Galaxy"],
+    "description": "Iconic rotating bezel returns alongside enhanced sleep tracking, personalized HR zones, and sleek stainless steel craftsmanship."
+  },
+  {
+    "id": "smarthome_hue_starter_kit",
+    "name": "Philips Hue White & Color Ambiance Starter Kit",
+    "category": "Smart Home",
+    "brand": "Philips Hue",
+    "price": 179.99,
+    "rating": 4.7,
+    "review_count": 3200,
+    "in_stock": true,
+    "tags": ["smart lighting", "rgb", "matter", "homekit", "alexa", "google home"],
+    "specs": {
+      "included": "3 A19 E26 Bulbs + Hue Bridge",
+      "lumens": "1100 lumens per bulb",
+      "protocol": "Zigbee / Matter / Bluetooth"
+    },
+    "compatibility": ["Apple HomeKit", "Amazon Alexa", "Google Assistant", "Matter"],
+    "description": "Transform home lighting with 16 million colors. Sync lights with movies, music, and games using the included Hue Bridge hub."
+  },
+  {
+    "id": "smarthome_nest_learning_thermostat",
+    "name": "Google Nest Learning Thermostat (4th Gen)",
+    "category": "Smart Home",
+    "brand": "Google",
+    "price": 279.99,
+    "rating": 4.6,
+    "review_count": 1900,
+    "in_stock": true,
+    "tags": ["thermostat", "energy saving", "smart home", "google", "matter"],
+    "specs": {
+      "display": "Domed Crystal Glass Display",
+      "compatibility_hvac": "95% of 24V Heating & Cooling Systems",
+      "sensors": "Temperature, Humidity, Proximity, Ambient Light"
+    },
+    "compatibility": ["Google Home", "Apple Home", "Amazon Alexa", "Matter"],
+    "description": "Sleek stainless steel smart thermostat that auto-schedules climate preferences to reduce home energy bills effortlessly."
+  },
+  {
+    "id": "smarthome_sonos_era_300",
+    "name": "Sonos Era 300 Smart Speaker",
+    "category": "Smart Home",
+    "brand": "Sonos",
+    "price": 449.00,
+    "rating": 4.7,
+    "review_count": 980,
+    "in_stock": true,
+    "tags": ["smart speaker", "spatial audio", "dolby atmos", "wifi speaker", "sonos"],
+    "specs": {
+      "audio": "6 Custom Drivers (4 Tweeters, 2 Woofers)",
+      "connectivity": "Wi-Fi 6, Bluetooth 5.0, USB-C Line-In",
+      "voice_assistants": "Sonos Voice Control, Amazon Alexa"
+    },
+    "compatibility": ["Apple AirPlay 2", "Spotify Connect", "Sonos App"],
+    "description": "Revolutionary spatial audio speaker delivering unmatched Dolby Atmos immersion. Elevates room-filling acoustic acoustics to new heights."
+  },
+  {
+    "id": "gaming_lg_ultragear_27",
+    "name": "LG UltraGear 27GR95QE OLED Gaming Monitor",
+    "category": "Gaming & Accessories",
+    "brand": "LG",
+    "price": 899.99,
+    "rating": 4.8,
+    "review_count": 1100,
+    "in_stock": true,
+    "tags": ["monitor", "oled", "240hz", "0.03ms", "qhd", "dual monitor support", "gaming"],
+    "specs": {
+      "screen_size": "27-inch QHD (2560 x 1440)",
+      "refresh_rate": "240Hz",
+      "response_time": "0.03ms GtG",
+      "ports": "2x HDMI 2.1, 1x DisplayPort 1.4, USB 3.0 Hub"
+    },
+    "compatibility": ["Windows", "macOS", "PS5", "Xbox Series X"],
+    "description": "World's first 240Hz OLED gaming monitor. Infinite contrast, 0.03ms response time, and HDMI 2.1 connectivity for next-gen setups."
+  },
+  {
+    "id": "gaming_logitech_g_pro_x_superlight_2",
+    "name": "Logitech G PRO X SUPERLIGHT 2 Wireless Gaming Mouse",
+    "category": "Gaming & Accessories",
+    "brand": "Logitech",
+    "price": 159.00,
+    "rating": 4.8,
+    "review_count": 2100,
+    "in_stock": true,
+    "tags": ["gaming", "mouse", "wireless", "ultra lightweight", "esports", "high dpi"],
+    "specs": {
+      "weight_grams": 60,
+      "sensor": "HERO 2 (32,000 DPI)",
+      "battery_life": "95 hours",
+      "switches": "LIGHTFORCE Hybrid Optical-Mechanical"
+    },
+    "compatibility": ["Windows", "macOS"],
+    "description": "Designed with world top esports pros. Weighs just 60 grams with LIGHTSPEED wireless precision and sub-micron tracking capability."
+  },
+  {
+    "id": "gaming_keychron_q1_max",
+    "name": "Keychron Q1 Max Wireless Mechanical Keyboard",
+    "category": "Gaming & Accessories",
+    "brand": "Keychron",
+    "price": 209.00,
+    "rating": 4.9,
+    "review_count": 780,
+    "in_stock": true,
+    "tags": ["keyboard", "mechanical", "aluminum", "hot-swappable", "qmk/via", "macOS", "windows"],
+    "specs": {
+      "layout": "75% Compact",
+      "body": "Full CNC Aluminum",
+      "connectivity": "2.4GHz / Bluetooth 5.1 / Type-C Wired",
+      "switches": "Gateron Jupiter Red (Hot-Swappable)"
+    },
+    "compatibility": ["macOS", "Windows", "Linux"],
+    "description": "Double-gasket aluminum keyboard engineered for sound dampening, custom keymaps via QMK/VIA, and seamless multi-device switching."
+  },
+  {
+    "id": "accessory_anker_737_powerbank",
+    "name": "Anker 737 Power Bank (PowerCore 24K)",
+    "category": "Gaming & Accessories",
+    "brand": "Anker",
+    "price": 149.99,
+    "rating": 4.8,
+    "review_count": 4200,
+    "in_stock": true,
+    "tags": ["powerbank", "fast charging", "140w", "travel", "laptop charger", "value"],
+    "specs": {
+      "capacity": "24,000mAh",
+      "max_output": "140W PD 3.1",
+      "display": "Smart Digital Display",
+      "ports": "2x USB-C, 1x USB-A"
+    },
+    "compatibility": ["MacBook", "Dell XPS", "iPhone", "Android", "Steam Deck"],
+    "description": "Ultra-powerful 140W bi-directional fast charger. Keeps laptops, phones, and handheld gaming consoles powered up anywhere."
+  },
+  {
+    "id": "accessory_caldigit_ts4_dock",
+    "name": "CalDigit TS4 Thunderbolt 4 Docking Station",
+    "category": "Gaming & Accessories",
+    "brand": "CalDigit",
+    "price": 399.99,
+    "rating": 4.7,
+    "review_count": 1350,
+    "in_stock": true,
+    "tags": ["dock", "thunderbolt 4", "dual monitor support", "macOS", "windows", "98w charging"],
+    "specs": {
+      "ports_count": 18,
+      "power_delivery": "98W to Host Laptop",
+      "monitor_support": "Dual 4K @ 60Hz or Single 8K",
+      "ethernet": "2.5 Gigabit Ethernet"
+    },
+    "compatibility": ["macOS (M1/M2/M3 Pro/Max)", "Windows Thunderbolt 4"],
+    "description": "The titan of docking stations. Offers an unbelievable 18 ports of expansion, 98W laptop charging, and dual 4K monitor connectivity."
+  },
+  {
+    "id": "accessory_samsung_t9_portable_ssd",
+    "name": "Samsung T9 Portable SSD 2TB",
+    "category": "Gaming & Accessories",
+    "brand": "Samsung",
+    "price": 219.99,
+    "rating": 4.8,
+    "review_count": 1890,
+    "in_stock": true,
+    "tags": ["storage", "ssd", "usb 3.2 gen 2x2", "rugged", "fast speed", "creator"],
+    "specs": {
+      "read_speed": "2,000 MB/s",
+      "capacity": "2TB",
+      "drop_resistance": "3 Meters (9.8 ft)",
+      "interface": "USB 3.2 Gen 2x2 Type-C"
+    },
+    "compatibility": ["Windows", "macOS", "Android", "iPhone 15/16 Pro"],
+    "description": "Blazing fast read/write speeds up to 2,000 MB/s housed in a slip-resistant rubberized thermal guard."
+  },
+  {
+    "id": "smart_home_ring_battery_doorbell_pro",
+    "name": "Ring Battery Doorbell Pro",
+    "category": "Smart Home",
+    "brand": "Ring",
+    "price": 229.99,
+    "rating": 4.6,
+    "review_count": 1120,
+    "in_stock": true,
+    "tags": ["video doorbell", "security", "radar motion", "battery", "alexa"],
+    "specs": {
+      "video_resolution": "1536p HD Head-to-Toe Video",
+      "connectivity": "Dual-Band Wi-Fi (2.4/5GHz)",
+      "features": "3D Motion Detection with Bird's Eye View"
+    },
+    "compatibility": ["Amazon Alexa", "Ring App"],
+    "description": "Top-of-the-line battery video doorbell with Head-to-Toe HD view, 3D Motion Detection, and color night vision."
+  },
+  {
+    "id": "laptop_hp_envy_x360_15",
+    "name": "HP Envy x360 2-in-1 15.6\"",
+    "category": "Laptops",
+    "brand": "HP",
+    "price": 829.99,
+    "rating": 4.5,
+    "review_count": 940,
+    "in_stock": true,
+    "tags": ["2-in-1", "touchscreen", "ryzen", "windows", "student", "value"],
+    "specs": {
+      "processor": "AMD Ryzen 5 7530U",
+      "ram": "16GB DDR4",
+      "storage": "512GB NVMe SSD",
+      "battery_life": "11.5 hours",
+      "weight_lbs": 4.1
+    },
+    "compatibility": ["Windows 11"],
+    "description": "Flexible 360-degree hinge converts this sleek aluminum laptop into a drawing tablet or presentation screen for versatile work."
+  }
+]

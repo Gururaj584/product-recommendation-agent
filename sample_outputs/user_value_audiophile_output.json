@@ -1,0 +1,122 @@
+{
+  "status": "success",
+  "user_id": "user_value_audiophile",
+  "user_name": "David Kim (Value Hunter & Audiophile)",
+  "user_description": "Smart shopper looking for high-fidelity sound or ANC without paying brand premium markup.",
+  "is_cold_start": false,
+  "explicit_constraints": {
+    "category": "Audio",
+    "max_budget": 160.0,
+    "desired_tags": [
+      "budget",
+      "value",
+      "audiophile",
+      "anc",
+      "long battery"
+    ],
+    "query": "I want great sounding headphones under $150. Either incredible neutral audiophile sound for home listening or long battery ANC for daily commutes."
+  },
+  "implicit_history_summary": {
+    "implicit_brands": [
+      "Lenovo",
+      "Sennheiser",
+      "Anker"
+    ],
+    "implicit_categories": [
+      "Gaming & Accessories",
+      "Audio",
+      "Laptops"
+    ],
+    "historical_avg_price": 269.73,
+    "frequent_tags": [
+      "value",
+      "budget",
+      "long battery",
+      "powerbank",
+      "fast charging"
+    ],
+    "has_history": true
+  },
+  "recommendations": [
+    {
+      "rank": 1,
+      "id": "audio_anker_soundcore_q45",
+      "name": "Anker Soundcore Space Q45",
+      "brand": "Anker",
+      "category": "Audio",
+      "price": 129.99,
+      "rating": 4.5,
+      "review_count": 2750,
+      "in_stock": true,
+      "tags": [
+        "budget",
+        "anc",
+        "value",
+        "long battery",
+        "wireless",
+        "over-ear"
+      ],
+      "specs": {
+        "noise_cancellation": "Adaptive Active Noise Cancellation",
+        "battery_life": "50 hours",
+        "connectivity": "Bluetooth 5.3 / LDAC",
+        "weight_grams": 292
+      },
+      "compatibility": [
+        "Windows",
+        "macOS",
+        "iOS",
+        "Android"
+      ],
+      "description": "Exceptional active noise cancellation and up to 50 hours of playback at a fraction of premium headphone prices. Outstanding value for money.",
+      "match_score": 76.2,
+      "rationale": "Priced at $129.99, it aligns precisely with your target budget limit. Features key requested attributes: budget, value, anc, long battery. Matches your past brand preference for Anker. Offers outstanding 50 hours endurance.",
+      "key_highlights": [
+        "budget",
+        "anc",
+        "value",
+        "long battery"
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "audio_sennheiser_hd560s",
+      "name": "Sennheiser HD 560S Reference Headphones",
+      "brand": "Sennheiser",
+      "category": "Audio",
+      "price": 149.95,
+      "rating": 4.7,
+      "review_count": 1620,
+      "in_stock": true,
+      "tags": [
+        "wired",
+        "audiophile",
+        "open-back",
+        "neutral sound",
+        "value",
+        "gaming"
+      ],
+      "specs": {
+        "noise_cancellation": "None (Open-Back Design)",
+        "battery_life": "N/A (Wired)",
+        "connectivity": "6.35mm / 3.5mm jack",
+        "weight_grams": 240
+      },
+      "compatibility": [
+        "PC",
+        "Mac",
+        "Audio Interface",
+        "Amplifier"
+      ],
+      "description": "Linear acoustic tuning for analytical listening sessions. Accurate bass response, ultra-comfortable plush ear cushions, and natural soundstage.",
+      "match_score": 66.1,
+      "rationale": "Priced at $149.95, it aligns precisely with your target budget limit. Features key requested attributes: value, audiophile. Matches your past brand preference for Sennheiser. Offers outstanding N/A (Wired) endurance.",
+      "key_highlights": [
+        "wired",
+        "audiophile",
+        "open-back",
+        "neutral sound"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "status": "success",
+  "user_id": "user_apple_ecosystem",
+  "user_name": "Sarah Jenkins (Apple Ecosystem & Premium Listener)",
+  "user_description": "Active customer deeply invested in the Apple ecosystem. Frequently travels for work and demands elite Active Noise Cancellation.",
+  "is_cold_start": false,
+  "explicit_constraints": {
+    "category": "Audio",
+    "max_budget": 600.0,
+    "desired_tags": [
+      "anc",
+      "wireless",
+      "spatial audio",
+      "apple ecosystem"
+    ],
+    "query": "Looking for top-tier wireless headphones or earbuds with unmatched noise cancellation for frequent flights and seamless integration with my MacBook and iPhone."
+  },
+  "implicit_history_summary": {
+    "implicit_brands": [
+      "Sony",
+      "Apple",
+      "Bose"
+    ],
+    "implicit_categories": [
+      "Wearables",
+      "Audio",
+      "Laptops"
+    ],
+    "historical_avg_price": 620.5,
+    "frequent_tags": [
+      "anc",
+      "wireless",
+      "apple ecosystem",
+      "over-ear",
+      "long battery"
+    ],
+    "has_history": true
+  },
+  "recommendations": [
+    {
+      "rank": 1,
+      "id": "audio_apple_airpods_max",
+      "name": "Apple AirPods Max",
+      "brand": "Apple",
+      "category": "Audio",
+      "price": 549.0,
+      "rating": 4.7,
+      "review_count": 3100,
+      "in_stock": true,
+      "tags": [
+        "anc",
+        "wireless",
+        "spatial audio",
+        "premium",
+        "apple ecosystem",
+        "over-ear"
+      ],
+      "specs": {
+        "noise_cancellation": "Active Noise Cancellation + Transparency",
+        "battery_life": "20 hours",
+        "connectivity": "Bluetooth 5.0 / Apple H1 Chip",
+        "weight_grams": 384.8
+      },
+      "compatibility": [
+        "macOS",
+        "iOS",
+        "Apple Watch",
+        "Apple TV"
+      ],
+      "description": "The ultimate personal listening experience. Apple-designed dynamic driver delivers high-fidelity audio, computational audio, and industry-leading ANC.",
+      "match_score": 81.5,
+      "rationale": "Priced at $549.00, it aligns precisely with your target budget limit. Features key requested attributes: anc, wireless, spatial audio, apple ecosystem. Matches your past brand preference for Apple. Offers outstanding 20 hours endurance.",
+      "key_highlights": [
+        "anc",
+        "wireless",
+        "spatial audio",
+        "premium"
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "audio_apple_airpods_pro_2",
+      "name": "Apple AirPods Pro (2nd Gen, USB-C)",
+      "brand": "Apple",
+      "category": "Audio",
+      "price": 249.0,
+      "rating": 4.8,
+      "review_count": 8900,
+      "in_stock": true,
+      "tags": [
+        "in-ear",
+        "anc",
+        "wireless",
+        "apple ecosystem",
+        "h2 chip",
+        "portable"
+      ],
+      "specs": {
+        "noise_cancellation": "2x Active Noise Cancellation + Adaptive Audio",
+        "battery_life": "6 hours (30 hours with case)",
+        "connectivity": "Bluetooth 5.3 / Apple H2 Chip",
+        "weight_grams": 5.3
+      },
+      "compatibility": [
+        "iOS",
+        "macOS",
+        "Apple Watch"
+      ],
+      "description": "Pro-level Active Noise Cancellation, Adaptive Audio, and Personalized Spatial Audio with dynamic head tracking. Seamless switching across Apple devices.",
+      "match_score": 79.2,
+      "rationale": "At $249.00, it fits comfortably within your $600.00 budget saving you $351.00. Features key requested attributes: anc, wireless, apple ecosystem. Matches your past brand preference for Apple. Offers outstanding 6 hours (30 hours with case) endurance.",
+      "key_highlights": [
+        "in-ear",
+        "anc",
+        "wireless",
+        "apple ecosystem"
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "audio_sony_wh1000xm5",
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "brand": "Sony",
+      "category": "Audio",
+      "price": 398.0,
+      "rating": 4.8,
+      "review_count": 4800,
+      "in_stock": true,
+      "tags": [
+        "anc",
+        "wireless",
+        "audiophile",
+        "long battery",
+        "multipoint",
+        "over-ear"
+      ],
+      "specs": {
+        "noise_cancellation": "Industry Leading Dual Processor ANC",
+        "battery_life": "30 hours",
+        "connectivity": "Bluetooth 5.2 / LDAC / 3.5mm",
+        "weight_grams": 250
+      },
+      "compatibility": [
+        "Windows",
+        "macOS",
+        "iOS",
+        "Android"
+      ],
+      "description": "Magnificent sound quality with two processors and eight microphones for incredible noise cancellation and ultra-clear hands-free calling.",
+      "match_score": 72.0,
+      "rationale": "At $398.00, it fits comfortably within your $600.00 budget saving you $202.00. Features key requested attributes: anc, wireless. Matches your past brand preference for Sony. Offers outstanding 30 hours endurance.",
+      "key_highlights": [
+        "anc",
+        "wireless",
+        "audiophile",
+        "long battery"
+      ]
+    }
+  ]
+}
